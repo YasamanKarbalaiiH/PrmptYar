@@ -1,0 +1,91 @@
+@import "tailwindcss";
+
+@theme {
+  /* Primary */
+  --color-primary: #ffbe91;
+  --color-primary-light: #ffddb0;
+  --color-primary-dark: #cfebff;
+
+  /* Background */
+  --color-background: #fffce1;
+  --color-white: #ffffff;
+
+  /* Text */
+  --color-text-primary: #3d3833;
+  --color-text-secondary: #756b60;
+  --color-text-muted: #a49a8e;
+
+  /* Border */
+  --color-border: #f0dccb;
+
+  /* Status / Dashboard */
+  --color-purple: #b9a6d8;
+  --color-blue: #cfebff;
+  --color-green: #b9dcc2;
+  --color-red: #c62828;
+  --color-yellow: #ffddb0;
+
+  /* Accent */
+  --color-orange: #ffbe91;
+
+  /* Light backgrounds */
+  --color-purple-bg: #f0eaf8;
+  --color-blue-bg: #cfebff;
+  --color-green-bg: #eaf5ec;
+  --color-red-bg: #fce8e8;
+  --color-yellow-bg: #ffddb0;
+}
+
+body {
+  color: var(--color-text-primary);
+  background-color: var(--color-background);
+  font-family: var(--font-main), sans-serif;
+}
+
+/* Active sidebar item */
+.active-sidebar {
+  background-color: var(--color-primary);
+  color: var(--color-text-primary);
+  transition: all 300ms ease-in-out;
+}
+
+/* Page animation */
+@keyframes pageEnter {
+  from {
+    opacity: 0;
+    transform: translateY(5px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-page-enter {
+  animation: pageEnter 300ms ease-out;
+}
+
+/* Sidebar scrollbar */
+.sidebar-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-primary) transparent;
+}
+
+/* Chrome, Edge, Safari */
+.sidebar-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+
+.sidebar-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.sidebar-scroll::-webkit-scrollbar-thumb {
+  background-color: var(--color-primary);
+  border-radius: 999px;
+}
+
+.sidebar-scroll::-webkit-scrollbar-thumb:hover {
+  background-color: #e99d70;
+}
