@@ -61,7 +61,10 @@ export default function ContactPage() {
                   </p>
                 </div>
               </a>
-              <div className="mt-5 flex items-center gap-4 rounded-2xl bg-background p-4 transition hover:bg-primary-light">
+              <a
+                href="mailto:yasamankarbalaii@gmail.com"
+                className="mt-5 flex items-center gap-4 rounded-2xl bg-background p-4 transition hover:bg-primary-light"
+              >
                 <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-blue-bg">
                   <LinkHorizontal size={21} />
                 </div>
@@ -72,7 +75,7 @@ export default function ContactPage() {
                     yasamankarbalaii@gmail.com
                   </p>
                 </div>
-              </div>
+              </a>
             </div>
 
             <div className="flex-1 rounded-3xl border border-border bg-primary-light p-6">
