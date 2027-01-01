@@ -1,0 +1,22 @@
+A high-resolution, photorealistic 2x5 grid containing 10 studio portraits
+
+CRITICAL AND NON-NEGOTIABLE CONSTRAINT:
+
+Every single element within these 10 portrait frames MUST remain absolutely identical, frozen, and unchanging, with the sole exception of the hair color.
+
+The subject's facial features, exact neutral expression, skin texture, makeup application, eye gaze, clothing folds, accessories, pose, and head tilt must be perfectly cloned across all 10 images. Furthermore, the entire studio background texture, lighting setup, shadows, and environmental atmosphere must be static and show ABSOLUTELY NO VARIATION between the frames. If the hair color changes, the lighting on the face and background must NOT shift to accommodate it; the scene is frozen in time.
+
+The ONLY variable allowed is the hair color, applied to the identical hairstyle in each frame. The 10 distinct trendy hair colors are:
+
+1. Platinum Blonde
+2. Deep Auburn Red
+3. Rich Chocolate Brown
+4. Vibrant Electric Blue
+5. Rose Gold
+6. Ash Grey
+7. Honey Blonde Balayage
+8. Dark Teal Green
+9. Pastel Lavender
+10. Copper Orange
+
+The final output is a perfectly consistent photographic grid.
