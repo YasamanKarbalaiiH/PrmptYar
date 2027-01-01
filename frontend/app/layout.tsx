@@ -11,8 +11,8 @@ const vazirmatn = localFont({
 
 export const metadata: Metadata = {
   title: {
-    default: "پرامپت‌یار | PromptYar",
-    template: "%s | پرامپت‌یار",
+    default: "پرامپت‌یار ",
+    template: "پرامپت‌یار",
   },
   description:
     "پرامپت‌یار؛ مجموعه‌ای هوشمند از پرامپت‌های آماده و تست‌شده برای تولید و ویرایش تصویر.",
